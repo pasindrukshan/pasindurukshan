@@ -1,6 +1,6 @@
 # Hey there, I'm an IT Undergraduate 
 
-I'm an Information Technology undergraduate passionate about software development, web technologies, and Artificial Intelligence. I enjoy building projects, exploring new technologies, and continuously improving my development skills.
+I'm Pasindu Rukshan and I'm an Information Technology undergraduate passionate about software development, web technologies, and Artificial Intelligence. I enjoy building projects, exploring new technologies, and continuously improving my development skills.
 
 ###  About Me
 
